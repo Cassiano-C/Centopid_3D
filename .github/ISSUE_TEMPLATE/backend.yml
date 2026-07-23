@@ -1,0 +1,38 @@
+name: "⚙️ Épico: Backend / Código"
+description: "Use para sistemas lógicos, física da moto, banco de dados de infrações ou o algoritmo A*."
+title: "[BACKEND] "
+labels: ["⚙️ Épico", "💻 Backend / Código"]
+body:
+  - type: markdown
+    attributes:
+      value: "### 🖥️ Especificação Técnica do Sistema\nPreencha os detalhes lógicos e requisitos de código para este macro-componente."
+  - type: textarea
+    id: objetivo_tecnico
+    attributes:
+      label: "🎯 Objetivo Técnico e Escopo"
+      placeholder: "Qual sistema será codificado? Descreva o comportamento esperado (Ex: Implementar a classe AStarPathfinding para calcular rotas no grid 10x10)."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: "🛑 Nível de Prioridade (MoSCoW)"
+      options:
+        - "Must Have (Essencial para a mecânica core existir)"
+        - "Should Have (Sistema importante, mas não impede o jogo de rodar)"
+        - "Could Have (Funcionalidade extra ou otimização secundária)"
+    validations:
+      required: true
+  - type: textarea
+    id: arquitetura
+    attributes:
+      label: "🛠️ Scripts, Classes ou Scripts Relacionados"
+      placeholder: "Quais scripts novos serão criados ou quais classes existentes da Unity serão modificadas? (Ex: StatusManager.cs, BikeController.cs)."
+  - type: textarea
+    id: checklist
+    attributes:
+      label: "📌 Sub-tarefas / Checklist de Programação"
+      value: |
+        - [ ] Criar a estrutura básica do Script / Classe
+        - [ ] Validar a lógica via Debug.Log no Console
+        - [ ] Realizar testes de integração com os outros sistemas

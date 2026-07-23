@@ -1,0 +1,38 @@
+name: "🛣️ Épico: Design de Nível / Ambiente de Testes"
+description: "Use para estruturação do grid 10x10, regras das infrações, lógica de tráfego e diálogos da CAPI."
+title: "[DESIGN/AMBIENTE] "
+labels: ["⚙️ Épico", "📝 Design / Roteiro"]
+body:
+  - type: markdown
+    attributes:
+      value: "### 🚧 Construção do Mundo e Balanceamento de Regras\nPreencha as regras de trânsito envolvidas, o comportamento do mapa ou o fluxo narrativo."
+  - type: textarea
+    id: objetivo_design
+    attributes:
+      label: "🎯 Objetivo do Level Design / Regra"
+      placeholder: "Qual o foco do mapa ou balanceamento? (Ex: Montar o grid de 10x10 quadras posicionando os spawn points de pedidos e o fluxo dos carros de IA)."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: "🛑 Nível de Prioridade (MoSCoW)"
+      options:
+        - "Must Have (Estrutura básica do mapa e calibração das leis do DETRAN)"
+        - "Should Have (Balanceamento refinado de tráfego e tempo de fases)"
+        - "Could Have (Variações climáticas como chuva ou rotas alternativas dinâmicas)"
+    validations:
+      required: true
+  - type: textarea
+    id: regras_detran
+    attributes:
+      label: "🚦 Leis do DETRAN ou Fluxo Narrativo Associado"
+      placeholder: "Se aplicável, descreva quais infrações reais estão atreladas a este ambiente ou quais diálogos serão disparados."
+  - type: textarea
+    id: checklist
+    attributes:
+      label: "📌 Sub-tarefas / Checklist de Level Design"
+      value: |
+        - [ ] Mapear os nós e colisores da malha urbana no editor da Unity
+        - [ ] Configurar os gatilhos (Triggers) de detecção de infração / entrega
+        - [ ] Validar o fluxo de navegação junto com os scripts de IA

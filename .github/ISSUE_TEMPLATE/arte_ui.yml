@@ -1,0 +1,38 @@
+name: "🎨 Épico: Arte / UI"
+description: "Use para modelagem 3D, sprites de veículos, telas de interface, feedbacks visuais ou pós-processamento."
+title: "[ARTE/UI] "
+labels: ["⚙️ Épico", "🎨 Arte / UI"]
+body:
+  - type: markdown
+    attributes:
+      value: "### 🖌️ Direção de Arte e Elementos Visuais\nPreencha os requisitos de design visual, dimensões e feedback de interface."
+  - type: textarea
+    id: objetivo_visual
+    attributes:
+      label: "🎯 Objetivo Visual / Interface"
+      placeholder: "O que precisa ser criado visualmente? (Ex: Tela de Recibo de Fim de Dia mostrando o saldo e multas de forma legível para mobile)."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: "🛑 Nível de Prioridade (MoSCoW)"
+      options:
+        - "Must Have (Interface/Arte essencial para o jogador conseguir jogar)"
+        - "Should Have (Elementos visuais importantes de feedback e imersão)"
+        - "Could Have (Polimento cosmético, animações extras ou efeitos de partículas)"
+    validations:
+      required: true
+  - type: textarea
+    id: especificacoes
+    attributes:
+      label: "📏 Especificações Técnicas da Arte"
+      placeholder: "Formatos desejados (Ex: Texturas em ASTC, Sprites UI em fatiamento 9-slicing, Material URP com Shader Graph)."
+  - type: textarea
+    id: checklist
+    attributes:
+      label: "📌 Sub-tarefas / Checklist de Arte"
+      value: |
+        - [ ] Criar o rascunho / Canvas inicial na Unity (UI Layout)
+        - [ ] Aplicar as texturas / Materiais finais otimizados para Mobile
+        - [ ] Testar a responsividade em diferentes resoluções de tela de celular

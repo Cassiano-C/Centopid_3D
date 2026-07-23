@@ -1,0 +1,18 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Build]/
+/[Builds]/
+/[尝ogs]/
+/[Vv]erison/
+*.cs0016
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+
+# Unity Logs
+/[Ll]ogs/
+/[Uu]serSettings/[Ll]ayouts/
